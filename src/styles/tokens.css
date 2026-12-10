@@ -1,0 +1,2 @@
+:root{color-scheme:light;--bg:#F8F7F3;--surface:#FFFFFF;--text:#232A29;--muted:#65716D;--border:#E2E5DF;--turquoise:#29BAAA;--surf:#8DDCB2;--fiesta:#F15D50;--daphne:#7BBDE8;--butter:#F4CF62;--shell:#F3A0AD;--tangerine:#EF914D;--lavender:#BA9BD8;--sherwood:#397D64;--accent-ink:#07675D;--font-ui:Manrope,system-ui,sans-serif;--font-display:'Bricolage Grotesque',Manrope,system-ui,sans-serif;--radius-card:14px;--radius-control:12px}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#171B1A;--surface:#222826;--text:#F0F3EE;--muted:#AAB9B2;--border:#34413C;--accent-ink:#8DDCB2}
